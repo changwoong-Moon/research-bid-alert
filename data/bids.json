@@ -1,13 +1,45 @@
 {
  "meta": {
-  "last_attempt": "2026-12-21T10:58:45+09:00",
-  "last_success": "2026-12-21T10:58:45+09:00",
+  "last_attempt": "2026-12-21T16:10:14+09:00",
+  "last_success": "2026-12-21T16:10:14+09:00",
   "last_attempt_ok": true,
   "last_error": "",
-  "fetch_window": "2026-12-18 00:00 ~ 2026-12-21 10:58",
+  "fetch_window": "2026-12-18 00:00 ~ 2026-12-21 16:10",
   "last_error_at": "2026-12-18T15:28:46+09:00"
  },
  "items": [
+  {
+   "bidNtceNo": "R26BK01916754",
+   "bidNtceOrd": "000",
+   "bidNtceNm": "[정책,051] 감염병 발생에 따른 사회적 영향 분석",
+   "ntceKindNm": "등록공고",
+   "ntceInsttNm": "질병관리청",
+   "dminsttNm": "질병관리청",
+   "bidNtceDt": "2026-12-21 12:43:53",
+   "rgstDt": "2026-12-21 12:43:53",
+   "bidClseDt": "2027-01-05 10:00:00",
+   "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916754&bidPbancOrd=000",
+   "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916754&bidPbancOrd=000",
+   "asignBdgtAmt": "100000000",
+   "presmptPrce": "90909091",
+   "_first_seen": "2026-12-21"
+  },
+  {
+   "bidNtceNo": "R26BK01916522",
+   "bidNtceOrd": "000",
+   "bidNtceNm": "새만금 조사연구 2026년도 요약보고서 유인",
+   "ntceKindNm": "등록공고",
+   "ntceInsttNm": "한국농어촌공사 농어촌연구원",
+   "dminsttNm": "한국농어촌공사 농어촌연구원",
+   "bidNtceDt": "2026-12-21 11:06:57",
+   "rgstDt": "2026-12-21 11:06:57",
+   "bidClseDt": "2026-12-21 14:00:00",
+   "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916522&bidPbancOrd=000",
+   "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916522&bidPbancOrd=000",
+   "asignBdgtAmt": "11600000",
+   "presmptPrce": "10545455",
+   "_first_seen": "2026-12-21"
+  },
   {
    "bidNtceNo": "R26BK01916348",
    "bidNtceOrd": "000",
@@ -88,6 +120,22 @@
    "_first_seen": "2026-12-21"
   },
   {
+   "bidNtceNo": "R26BK01913579",
+   "bidNtceOrd": "000",
+   "bidNtceNm": "국내가격 상승 정도에 따른 위기단계 설정기준 마련 연구",
+   "ntceKindNm": "등록공고",
+   "ntceInsttNm": "조달청 대전지방조달청",
+   "dminsttNm": "농림축산식품부",
+   "bidNtceDt": "2026-12-21 12:58:52",
+   "rgstDt": "2026-12-21 12:58:52",
+   "bidClseDt": "2027-01-05 10:00:00",
+   "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913579&bidPbancOrd=000",
+   "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913579&bidPbancOrd=000",
+   "asignBdgtAmt": "151450000",
+   "presmptPrce": "136363636",
+   "_first_seen": "2026-12-21"
+  },
+  {
    "bidNtceNo": "R26BK01912236",
    "bidNtceOrd": "000",
    "bidNtceNm": "2027년 한국언론진흥재단 법인회계 자산운용컨설팅",
@@ -128,7 +176,7 @@
    "dminsttNm": "국가유산청 국립문화유산연구원",
    "bidNtceDt": "2026-12-18 19:07:19",
    "rgstDt": "2026-12-18 19:07:19",
-   "bidClseDt": "2026-12-21 11:00:00",
+   "bidClseDt": "2026-12-21 11:30:00",
    "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915365&bidPbancOrd=000",
    "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915365&bidPbancOrd=000",
    "asignBdgtAmt": "39600000",
