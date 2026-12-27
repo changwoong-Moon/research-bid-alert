@@ -1,13 +1,29 @@
 {
  "meta": {
-  "last_attempt": "2026-12-26T19:56:46+09:00",
-  "last_success": "2026-12-26T19:56:46+09:00",
+  "last_attempt": "2026-12-27T11:28:50+09:00",
+  "last_success": "2026-12-27T11:28:50+09:00",
   "last_attempt_ok": true,
   "last_error": "",
-  "fetch_window": "2026-12-23 00:00 ~ 2026-12-26 19:56",
+  "fetch_window": "2026-12-24 00:00 ~ 2026-12-27 11:28",
   "last_error_at": "2026-12-24T16:20:30+09:00"
  },
  "items": [
+  {
+   "bidNtceNo": "R26BK01924779",
+   "bidNtceOrd": "000",
+   "bidNtceNm": "(수의시담) 울산광역시 시내버스 공영제 도입 타당성 검토 연구용역",
+   "ntceKindNm": "등록공고",
+   "ntceInsttNm": "울산광역시",
+   "dminsttNm": "울산광역시",
+   "bidNtceDt": "2026-12-27 09:37:36",
+   "rgstDt": "2026-12-27 09:37:36",
+   "bidClseDt": "2026-12-28 11:00:00",
+   "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924779&bidPbancOrd=000",
+   "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924779&bidPbancOrd=000",
+   "asignBdgtAmt": "500000000",
+   "presmptPrce": "454545455",
+   "_first_seen": "2026-12-27"
+  },
   {
    "bidNtceNo": "R26BK01924914",
    "bidNtceOrd": "000",
