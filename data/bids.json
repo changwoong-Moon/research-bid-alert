@@ -1,13 +1,29 @@
 {
  "meta": {
-  "last_attempt": "2026-12-31T16:53:54+09:00",
-  "last_success": "2026-12-31T16:53:54+09:00",
+  "last_attempt": "2026-12-31T21:15:46+09:00",
+  "last_success": "2026-12-31T21:15:46+09:00",
   "last_attempt_ok": true,
   "last_error": "",
-  "fetch_window": "2026-12-28 00:00 ~ 2026-12-31 16:53",
+  "fetch_window": "2026-12-28 00:00 ~ 2026-12-31 21:15",
   "last_error_at": "2026-12-29T21:26:45+09:00"
  },
  "items": [
+  {
+   "bidNtceNo": "R26BK01932278",
+   "bidNtceOrd": "000",
+   "bidNtceNm": "(교무-현장) 2027년도 장기현장실습장 안전관리점검 컨설팅 용역 업체 선정 의뢰",
+   "ntceKindNm": "등록공고",
+   "ntceInsttNm": "조달청",
+   "dminsttNm": "농림축산식품부 한국농수산대학교",
+   "bidNtceDt": "2026-12-31 17:39:21",
+   "rgstDt": "2026-12-31 17:39:21",
+   "bidClseDt": "2027-01-21 10:00:00",
+   "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932278&bidPbancOrd=000",
+   "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932278&bidPbancOrd=000",
+   "asignBdgtAmt": "566709460",
+   "presmptPrce": "511024818",
+   "_first_seen": "2026-12-31"
+  },
   {
    "bidNtceNo": "R26BK01932117",
    "bidNtceOrd": "000",
