@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_attempt": "2027-01-02T16:40:41+09:00",
+  "last_attempt": "2027-01-02T20:25:34+09:00",
   "last_success": "2027-01-02T16:40:41+09:00",
-  "last_attempt_ok": true,
-  "last_error": "",
+  "last_attempt_ok": false,
+  "last_error": "네트워크 오류로 API 호출에 3회 모두 실패했습니다: <urlopen error [Errno 110] Connection timed out>",
   "fetch_window": "2026-12-30 00:00 ~ 2027-01-02 16:40",
-  "last_error_at": "2026-12-29T21:26:45+09:00"
+  "last_error_at": "2027-01-02T20:25:34+09:00"
  },
  "items": [
   {
